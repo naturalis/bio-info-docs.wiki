@@ -1,5 +1,3 @@
-# Bioinformatics at Naturalis
-
 This Wiki aggregates links and documentation to help address the bioinformatics needs among researchers at Naturalis.
 The Wiki covers the following subjects:
 

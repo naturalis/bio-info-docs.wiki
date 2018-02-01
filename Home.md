@@ -10,13 +10,13 @@ The Wiki covers the following subjects:
 - **CRS** - access, managing data, linking barcodes
 - **GitHub** - access, managing source code
 - **PhyloStack** - access, running analyses, managing data, adding tools
-- **Scanning** - access, running analyses, managing data
 
 ## Analysis and consulting
 
 - **Metabarcoding** - taxonomic identification of mixed samples, using **Galaxy** tools
 - **Genomics** - mapping assemblies, de novo assemblies, using **OpenStack**
 - **Phylogenetics** - phylogenetic tree inference, using the **PhyloStack**
+- **Scanning** - access, running analyses, managing data
 
 ## Training
 

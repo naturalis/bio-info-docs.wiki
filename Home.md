@@ -24,6 +24,7 @@ The Wiki covers the following subjects:
 - **Student supervision** - bachelor, MSc, PhD student (joint) supervision
 - **CRS training** - managing specimen and barcode data with CRS and Geneious
 - **OpenStack training** - getting started with the private cloud
+- **[Methods in Biodiversity Analysis](http://github.com/naturalis/mebioda)** - MSc course with relevant data science components
 
 ## Miscellaneous
 

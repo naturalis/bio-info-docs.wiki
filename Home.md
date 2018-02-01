@@ -7,7 +7,7 @@ The Wiki covers the following subjects:
 
 - **OpenStack** - access, acquiring and managing compute resources
 - **Galaxy** - access, running analyses, managing data, adding tools
-- **CRS** - access, managing data, linking barcodes
+- **CRS** - access, managing data, linking barcodes, accessing the **NBA**
 - **GitHub** - access, managing source code
 - **PhyloStack** - access, running analyses, managing data, adding tools
 - **Storage** - access, managing/retrieving data

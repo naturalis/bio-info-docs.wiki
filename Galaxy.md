@@ -5,5 +5,4 @@
 **[Galaxy manual](https://drive.google.com/open?id=0B5yXZcHijKoRaXVpazBTSjhHTXM)**  
 **[Galaxy Docs Naturalis](https://drive.google.com/drive/folders/0B5yXZcHijKoRfjhUWDVtVVUxT1JLY0ZydHM5SnZlRUhnWTZVWTh0aHNTcjV0MDVkM3FBblE)**  
 **[Galaxy-server at Naturalis](http://145.136.240.164:8080/user/login?use_panels=True&redirect=%2Fuser%2F)**
-https://galaxyproject.org/learn/
 **[learn Galaxy](https://galaxyproject.org/learn/)**

@@ -15,7 +15,7 @@ The Wiki covers the following subjects:
 - **Metabarcoding** - taxonomic identification of mixed samples, using **[Galaxy](http://145.136.240.164:8080/user/login?use_panels=True&redirect=%2Fuser%2F)** tools
 - **Genomics** - mapping assemblies, de novo assemblies, using **[OpenStack](https://github.com/naturalis/openstack-docs/wiki)**
 - **Phylogenetics** - phylogenetic tree inference, using the **[PhyloStack](http://cdoorenweerd.github.io/PhylOStack/)**
-- **Scanning** - access, running analyses, managing data ([CT](https://docs.google.com/document/d/1wqR1tdmRiO9HFfa1z0323U33vEIV8KFHOEG-zTEAZBg/edit), [SEM](https://docs.google.com/document/d/1yee7BlXbVxmznUx8E0HOcp2T8TWpsnt9w0Iqs4IQrZ8/edit), [TEM](https://docs.google.com/document/d/1KQvxpafFH0zxg8DPA6bzc7ga2tR7Awoxbp-TVPHDVwQ/edit))
+- **Scanning** - access, running analyses, managing data ([CT](https://docs.google.com/document/d/10CBl3G8_IM63csK0Q9ybazzOta2AfgLqWqkzhMGnHnQ/edit), [SEM](https://docs.google.com/document/d/1yee7BlXbVxmznUx8E0HOcp2T8TWpsnt9w0Iqs4IQrZ8/edit), [TEM](https://docs.google.com/document/d/1KQvxpafFH0zxg8DPA6bzc7ga2tR7Awoxbp-TVPHDVwQ/edit))
 
 ## Training
 

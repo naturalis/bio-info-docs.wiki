@@ -31,7 +31,7 @@ The Wiki covers the following subjects:
 ## Products
 
 - **[HTS barcode checker script](https://github.com/naturalis/HTS-barcode-checker)** - for automated detection of CITES listed species published in **[BMC Bioinformatics](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3922334/pdf/1471-2105-15-44.pdf)**
-- **[gene lineage inference scripts](https://zenodo.org/record/44533#.Wo62he7wbVo)** - for analysing and visualising gene duplication and divergence published in **[BMC Evolutionary Biology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5364718/pdf/12862_2017_Article_938.pdf)** 
+- **[Gene lineage inference scripts](https://zenodo.org/record/44533#.Wo62he7wbVo)** - for analysing and visualising gene duplication and divergence published in **[BMC Evolutionary Biology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5364718/pdf/12862_2017_Article_938.pdf)** 
 
 
 

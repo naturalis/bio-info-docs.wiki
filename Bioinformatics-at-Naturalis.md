@@ -30,5 +30,5 @@ The Wiki covers the following subjects:
 
 ## Products
 
-- **[Publications](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3922334/pdf/1471-2105-15-44.pdf)** - HTS barcode checker for automated detection of CITES listed species, published in BMC Bioinformatics
+- **[Publication](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3922334/pdf/1471-2105-15-44.pdf)** - HTS barcode checker for automated detection of CITES listed species in BMC Bioinformatics
 

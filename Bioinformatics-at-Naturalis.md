@@ -26,5 +26,9 @@ The Wiki covers the following subjects:
 
 ## Miscellaneous
 
-- **[Products](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3922334/pdf/1471-2105-15-44.pdf)** - HTS barcode checker for automated detection of CITES listed species, published in BMC Bioinformatics
 - **[Grant proposals](https://sites.google.com/a/naturalis.nl/social-intranet/home/support/Grants)** - defining bioinformatics needs, allocating funding
+
+## Products
+
+- **[Publications](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3922334/pdf/1471-2105-15-44.pdf)** - HTS barcode checker for automated detection of CITES listed species, published in BMC Bioinformatics
+

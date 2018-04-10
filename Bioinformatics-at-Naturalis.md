@@ -32,6 +32,8 @@ The Wiki covers the following subjects:
 
 - **[HTS barcode checker script](https://github.com/naturalis/HTS-barcode-checker)** - for automated detection of CITES listed species published in **[BMC Bioinformatics](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3922334/pdf/1471-2105-15-44.pdf)**
 - **[Gene lineage inference scripts](https://zenodo.org/record/44533#.Wo62he7wbVo)** - for analysing and visualising gene duplication and divergence published in **[BMC Evolutionary Biology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5364718/pdf/12862_2017_Article_938.pdf)** 
+- **[Self-Updating Platform for the Estimation of Rates of Speciation, Migration, And Relationships between Taxa](https://github.com/naturalis/supersmart)** - for species tree inference, published in **[Systematic Biology](https://doi.org/10.1093/sysbio/syw066)**
+- **[Monophylizer](https://github.com/naturalis/monophylizer)** - for detecting polyphyly and paraphyly in barcoding trees, published in **[Systematic Biology](https://doi.org/10.1093/sysbio/syw044)**
 
 
 

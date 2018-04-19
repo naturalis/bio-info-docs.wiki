@@ -35,6 +35,7 @@ The Wiki covers the following subjects:
 - **[Self-Updating Platform for the Estimation of Rates of Speciation, Migration, And Relationships between Taxa](https://github.com/naturalis/supersmart)** - for species tree inference, published in **[Systematic Biology](https://doi.org/10.1093/sysbio/syw066)**
 - **[Monophylizer](https://github.com/naturalis/monophylizer)** - for detecting polyphyly and paraphyly in barcoding trees, published in **[Systematic Biology](https://doi.org/10.1093/sysbio/syw044)**
 - **[Naturalis Biodiversity API R client](https://github.com/naturalis/nbaR)** - for accessing and querying data on specimens in the Naturalis collection (manuscript in prep)
+- **[phylotaR](https://github.com/AntonelliLab/phylotaR)** - automated pipeline for retrieving orthologous DNA sequences from GenBank in R, **[preprint](http://doi.org/10.20944/preprints201804.0047.v1)**
 
 
 

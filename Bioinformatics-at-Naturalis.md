@@ -8,7 +8,7 @@ The Wiki covers the following subjects:
 - **[CRS](https://crs.naturalis.nl/Atlantisweb/pages/publiek/Login.aspx?restart=true&action=afmelden)** - access, managing data, linking barcodes, accessing the **[NBA](https://science.naturalis.nl/en/ict/products/data-api/)**
 - **[GitHub](https://github.com/naturalis)** - access, managing source code
 - **[PhyloStack](http://cdoorenweerd.github.io/PhylOStack/)** - access, running analyses, managing data, adding tools
-- **Storage** - access, managing/retrieving data
+- **[Storage](Data-storage-in-the-cloud)** - access, managing/retrieving data
 
 ## Analysis and consulting
 

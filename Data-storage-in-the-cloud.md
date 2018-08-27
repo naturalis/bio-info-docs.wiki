@@ -4,6 +4,8 @@ If you are only interested in sharing and moving data around by pointing and cli
 
 # Option 2: Cloud volumes
 
+(Note that there is also a [concise how to](https://github.com/naturalis/openstack-docs/wiki/Howto:-Creating-and-using-Volumes-on-a-Linux-instance) provided by the ICT dept. describing the same steps)
+
 If you want programmatic access (e.g. from scripts or command line programs) then it makes sense to make a 'data volume' in the open stack cloud. This functions more or less as a virtual USB drive that you can connect to different instances. Here now follows a quick step by step for how to do this:
 
 1. Within your OpenStack project, click the 'Volumes' menu item on the left (under 'Compute')

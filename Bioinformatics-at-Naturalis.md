@@ -36,6 +36,7 @@ The Wiki covers the following subjects:
 - **[Monophylizer](https://github.com/naturalis/monophylizer)** - for detecting polyphyly and paraphyly in barcoding trees, published in **[Systematic Biology](https://doi.org/10.1093/sysbio/syw044)**
 - **[Naturalis Biodiversity API R client](https://github.com/naturalis/nbaR)** - for accessing and querying data on specimens in the Naturalis collection (manuscript in prep)
 - **[phylotaR](https://github.com/AntonelliLab/phylotaR)** - automated pipeline for retrieving orthologous DNA sequences from GenBank in R, **[preprint](http://doi.org/10.20944/preprints201804.0047.v1)**
+- **[WGS2NCBI](https://github.com/naturalis/wgs2ncbi)** - toolkit for preparing genomes for submission to NCBI, also available as Galaxy tools on the test server @ http://145.136.243.15:8080/
 
 
 

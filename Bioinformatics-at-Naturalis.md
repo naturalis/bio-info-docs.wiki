@@ -28,6 +28,7 @@ The Wiki covers the following subjects:
 ## Miscellaneous
 
 - **[Grant proposals](https://sites.google.com/a/naturalis.nl/social-intranet/home/support/Grants)** - defining bioinformatics needs, allocating funding
+- **[Data Management](https://drive.google.com/file/d/16HisVIwSRzReR1ZsWQnIemD8nviyDbud/view)** - Naturalis policy, applicable to all researchers and students
 
 ## Products
 

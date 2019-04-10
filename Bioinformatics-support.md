@@ -13,5 +13,5 @@ Naturalis has a total of 2.5FTE in bioinformaticians within the organization:
 You can apply for support from the bioinformaticians by following these steps:
 
 1. [Read the documentation](https://docs.google.com/document/d/10H7b70v9uP3VayAu0KZ9NPFEXURMX1FwafJSAbVB9W4/edit) that outlines the process and responsibilities.
-2. [Make a copy of this form](https://docs.google.com/spreadsheets/d/1WEdh298hrz7nsgtQS41E74B_VgyjufrsqJLW7O5n4Cg/edit?usp=sharing), fill it out, and share it with those involved in the decision making process.
+2. [Make a copy of this form](https://docs.google.com/spreadsheets/d/1xvAcBK3kDqTcPBg89wjBxZ6V_tsWadFdekyqorXt1_Y/copy), fill it out, and share it with those involved in the decision making process.
 3. If granted, follow your project's progress in the [spreadsheet](https://docs.google.com/spreadsheets/d/19zcrP2D3ZrUUULI1-ZiBup0k0Z9j74iwJyQnbKf8e68/edit?usp=sharing)

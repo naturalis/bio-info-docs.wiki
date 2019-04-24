@@ -7,4 +7,4 @@
 **[Galaxy-server at Naturalis](http://145.136.240.164:8080/user/login?use_panels=True&redirect=%2Fuser%2F)**
 
 **[learn Galaxy](https://galaxyproject.org/learn/)**
-**[Galaxy Configuration](Galaxy Configuration)**
+**[Galaxy Configuration](Galaxy_Configuration)**

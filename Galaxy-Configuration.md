@@ -1,0 +1,3 @@
+- The galaxy server at Naturalis runs in an Ubuntu 18.04LTS instance in the OpenStack private cloud.
+- Normally, the instance has an additional volume mounted for data files (**note**: keep this in mind when taking snapshots of the instance, and generally be aware of the storage limitations of this volume).
+- Additional tool wrappers are developed under the Naturalis github organization, and are named `galaxy-tool-*`, where the asterisk is the tool name. For example: [here](https://github.com/naturalis?q=galaxy-tool).

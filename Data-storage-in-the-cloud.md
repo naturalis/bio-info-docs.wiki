@@ -1,6 +1,6 @@
 # Option 1: Google Drive
 
-If you are only interested in sharing and moving data around by pointing and clicking then this is the obvious choice right now.
+If you are only interested in sharing and moving data around by pointing and clicking then this is the obvious choice right now. Note that the high-mem cluster has [gdrive](https://github.com/gdrive-org/gdrive) installed.
 
 # Option 2: Cloud volumes
 

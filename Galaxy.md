@@ -6,4 +6,5 @@
 - [Galaxy Docs Naturalis](https://drive.google.com/drive/folders/0B5yXZcHijKoRfjhUWDVtVVUxT1JLY0ZydHM5SnZlRUhnWTZVWTh0aHNTcjV0MDVkM3FBblE) _Note: outdated_  
 - [Galaxy-server at Naturalis](http://145.136.240.164:8080/user/login?use_panels=True&redirect=%2Fuser%2F) _Note: in migration to Ubuntu 18.04LTS_
 - [Galaxy Configuration](Galaxy_Configuration)
+- **[New Galaxy Docs](https://github.com/naturalis/naturalis-galaxy-tutorials)**
 - [learn Galaxy](https://galaxyproject.org/learn/) _external link_

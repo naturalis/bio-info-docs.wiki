@@ -60,3 +60,11 @@ First things first, how to connect to dino on OSX?
 2. As the address, enter `smb://nnm.local` and click connect
 3. Select "Registered user" ("Geregistreerde gebruiker") and enter your normal user + password credentials
 4. Select the "DINO" volume from the list of available volumes
+
+How to connect to dino on the high mem cluster?
+
+`mount_dino -u <user> -p <pass> -m <mountpoint>`
+
+- -u is your normal user name, e.g. rutger.vos
+- -p is your log on password
+- -m is a mount point, i.e. a folder that will become the shortcut to the DINO

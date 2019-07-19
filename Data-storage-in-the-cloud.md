@@ -51,3 +51,12 @@ Notice how there is /dev/vdb, which is only 64MiB, but also /dev/vdc, having 900
 9. Create a location ('mount point') to which the drive will be attached, e.g. `mkdir /home/ubuntu/data`
 10. Mount the drive: `sudo mount /dev/vdc /home/ubuntu/data`
 11. Give the drive to the ubuntu user: `sudo chown ubuntu`
+
+# Option 3: Dino
+
+First things first, how to connect to dino on OSX?
+
+1. Go to Finder, select "Go" ("Ga") from the top menu and select "Connect to server" ("Verbind met server")
+2. As the address, enter `smb://nnm.local` and click connect
+3. Select "Registered user" ("Geregistreerde gebruiker") and enter your normal user + password credentials
+4. Select the "DINO" volume from the list of available volumes

@@ -1,6 +1,8 @@
 This Wiki aggregates links and documentation to help address the bioinformatics needs among researchers at Naturalis.
 The Wiki covers the following subjects:
 
+## [Bioinformatics support](https://github.com/naturalis/bio-info-docs/wiki/Bioinformatics-support) - how to submit and track progress
+
 ## Infrastructure
 
 - **[OpenStack](https://github.com/naturalis/openstack-docs/wiki)** - access, acquiring and managing compute resources
@@ -16,7 +18,6 @@ The Wiki covers the following subjects:
 - **Genomics** - mapping assemblies, de novo assemblies, using **[OpenStack](https://github.com/naturalis/openstack-docs/wiki)**
 - **Phylogenetics** - phylogenetic tree inference, using the **[PhyloStack](http://cdoorenweerd.github.io/PhylOStack/)**
 - **Scanning** - access, running analyses, managing data ([CT](https://docs.google.com/document/d/10CBl3G8_IM63csK0Q9ybazzOta2AfgLqWqkzhMGnHnQ/edit), [SEM](https://docs.google.com/document/d/1yee7BlXbVxmznUx8E0HOcp2T8TWpsnt9w0Iqs4IQrZ8/edit), [TEM](https://docs.google.com/document/d/1KQvxpafFH0zxg8DPA6bzc7ga2tR7Awoxbp-TVPHDVwQ/edit))
-- **[Bioinformatics support](https://github.com/naturalis/bio-info-docs/wiki/Bioinformatics-support)** - project level support
 
 ## Training
 

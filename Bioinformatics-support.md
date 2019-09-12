@@ -7,8 +7,8 @@ Naturalis has a total of 2.5FTE in bioinformaticians within the organization:
 - [Dick Groenenberg](https://smoelenboek.naturalis.nl/smoel/253), who is a part-time (0.8 FTE) bioinformatician. Dick is specialized in DNA sequence analysis, e.g. for the purpose of 
   small genome assembly and phylogenetics.
 - [Rutger Vos](https://smoelenboek.naturalis.nl/smoel/744), part-time (0.5FTE) bioinformatician and part-time
-  researcher in Understanding Evolution. Rutger is skilled in a variety of technologies and programming languages
-  useful for developing complex workflows, new tools, or algorithms.
+  researcher in Understanding Evolution. Rutger applies a variety of technologies and programming languages
+  to develop complex workflows, new tools, and algorithms.
 
 You can apply for support from the bioinformaticians by following these steps:
 

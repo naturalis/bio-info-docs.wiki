@@ -50,7 +50,7 @@ Notice how there is /dev/vdb, which is only 64MiB, but also /dev/vdc, having 900
 8. Create the filesystem in the /dev/vdc partition by `sudo mkfs.ext4 /dev/vdc` (hit 'y' to confirm)
 9. Create a location ('mount point') to which the drive will be attached, e.g. `mkdir /home/ubuntu/data`
 10. Mount the drive: `sudo mount /dev/vdc /home/ubuntu/data`
-11. Give the drive to the ubuntu user: `sudo chown ubuntu`
+11. Give the drive to the ubuntu user: `sudo chown ubuntu /home/ubuntu/data`
 
 # Option 3: Dino
 

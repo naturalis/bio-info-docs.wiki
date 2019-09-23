@@ -11,6 +11,7 @@ The Wiki covers the following subjects:
 - **[GitHub](https://github.com/naturalis)** - access, managing source code
 - **[PhyloStack](http://cdoorenweerd.github.io/PhylOStack/)** - access, running analyses, managing data, adding tools
 - **[Storage](Data-storage-in-the-cloud)** - access, managing/retrieving data
+- **[High Mem Node](High-mem-node)** - getting accounts, access, submitting jobs
 
 ## Analysis and support
 

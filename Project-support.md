@@ -1,4 +1,4 @@
-Naturalis has a total of 2.5FTE in bioinformaticians within the organization:
+Naturalis has a total of 1.3FTE in bioinformaticians within the organization:
 
 <!--
 - [Marten Hoogeveen](https://smoelenboek.naturalis.nl/smoel/314), who is a project staffer working in the lab.

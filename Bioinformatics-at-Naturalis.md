@@ -1,7 +1,7 @@
 This Wiki aggregates links and documentation to help address the bioinformatics needs among researchers at Naturalis.
 The Wiki covers the following subjects:
 
-## [Bioinformatics support](https://github.com/naturalis/bio-info-docs/wiki/Bioinformatics-support) - how to submit and track projects
+## [Project support](https://github.com/naturalis/bio-info-docs/wiki/Project-support) - how to submit and track projects
 
 ## Infrastructure
 

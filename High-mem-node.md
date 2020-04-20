@@ -1,11 +1,22 @@
-# HPC hardware requirements
+# Summary
+
+This document summarizes the lessons learned from running a 1.0 implementation of a multi-user, high-performance compute cluster built around O&O's investment in working memory (i.e. 1TB RAM). The issues that were encountered are fixable, but require a migration to a reconfigured system. The recommendations for this migration are as follows:
+
+- Hardware resources are no longer allocated and managed by OpenStack but made available as 'bare metal'.
+- The equivalent in real hardware as was assigned to the OpenStack project should be sufficient, provided that the research data management dossier progresses, both in terms of policy and infrastructure for archival storage.
+- The basic multi-user system is maintained but becomes more restrictive in user data storage quota and number of jobs to launch concurrently.
+- Administration of this system is handled by power users from O&O, who operate with a ticketing system for tracking progress on tasks and incidents.
+
+# Background
+
+## HPC hardware requirements
 
 The Research and Education sector has invested in extra working memory ([RAM](https://nl.wikipedia.org/wiki/Random-access_memory)) by acquiring a unit of 1TB. This is a precious resource that can be leveraged for high-performance computing (HPC), provided all other components required for a working system are also sufficiently provisioned and configured. In terms of hardware, these components are the following:
 
 - **[CPU](https://nl.wikipedia.org/wiki/Processor_(computer))** - this is the hamster wheel that does the actual computing, so this also needs to be both fast but also somehow parallelized (i.e. multiple hamster wheels, spinning side by side, very quickly). Although relatively many _virtual_ CPUs have been allocated to high mem system version 1.0, performance is suboptimal for reasons outlined below.
 - **Storage** - our research generates more and more raw input data, and analysis workflows also generate intermediate data that requires yet more storage. Within this context, it is useful to make a distinction between _archival_ storage on the one hand, e.g. for immutable, raw input data, and _working_ storage for data that is actively being processed on the other. The former can be cheaper and slower (but bigger), the latter should be faster but consequently will be smaller and more expensive. At the onset of high mem 1.0, only limited fast storage was assigned. Some network storage has since been added but both are a haphazard mix of _archival_ and _working_ storage.
 
-# Putting components together
+## Putting components together
 
 The approach so far has been to provision the 1TB RAM unit out of the pool of existing hardware (CPU and storage) from the server racks of Naturalis co-located at an off-site data center. This hardware is administered using [OpenStack](https://en.wikipedia.org/wiki/OpenStack). Integrated into this system, the 1TB RAM unit is part of an OpenStack _project_ where quota for other hardware components (CPU, Storage) are determined at project start in order to allow putting together high mem instances however researchers see fit. As actual needs arise, real CPU resources are then allocated in the overall OpenStack pool. In terms of performance, this has some important consequences. The 64 CPUs that OpenStack allocates to the project are _virtual_: there is not a specific rack that has this number of real CPUs dedicated to the 1TB RAM unit, rather, these resources are scavenged in chunks out of the rest of the OpenStack pool. This incurs some performance overhead that manifests especially when multiple computationally intensive jobs are launched in parallel, causing extreme system degradation.
 
@@ -19,7 +30,7 @@ An alternative is to provide access to the system under a multi-user model. Rese
 
 This multi-user model, more or less the standard in academic computing, was chosen. Under this model, resources are used more efficiently but sharing the resources raises its own challenges. The system now needs an administrator - or better, an admin team - to create accounts and install software. Users need to be careful to not exceed CPU capacity of the system (which is hard to guess given the _virtual_ CPUs, but somewhat configurable by changing SLURM settings). Users also need to be careful not to exceed storage capacity. The initial approach was to assume that the honor system will work and everybody stays within reasonable bounds of disk space usage. It turns out that this failed to work and that both imposed disk quota and perhaps a mechanism for rotating stale data away from the working storage should be enacted.
 
-## Lessons learned, moving forward
+# Lessons learned, moving forward
 
 The experiences with the high mem node so far show that the hybrid approach of running a multi-user, cluster-like HPC system under OpenStack is suboptimal. The allocation of virtual CPU makes it difficult to plan multiple, concurrent, intensive jobs. Storage can not easily be reallocated and has become a patchwork. The main advantage of OpenStack, that instances and users are insulated from one another and can do what they want, is not realized. Nevertheless, the hardware allocated (albeit in part virtually) should make for a very powerful system. It just needs a rethink.
 

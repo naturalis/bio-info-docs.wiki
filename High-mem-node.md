@@ -2,7 +2,7 @@
 
 ## Requirements for doing computational research with 1TB RAM
 
-**Hardware and software must come together to get the most out of 1TB RAM**
+**Hardware and software must come together to get the most out of high mem investment**
 
 The Research and Education sector has invested in extra working memory ([RAM](https://nl.wikipedia.org/wiki/Random-access_memory)) by acquiring a unit of 1TB. This is a precious resource that can be leveraged to do computational research, provided all other components required for a working system are also sufficiently provisioned and configured. In terms of hardware, these components are the following:
 

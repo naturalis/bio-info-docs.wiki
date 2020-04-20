@@ -11,9 +11,9 @@ This document summarizes the lessons learned from running a 1.0 implementation o
 
 ## HPC hardware requirements
 
-The Research and Education sector has invested in extra working memory ([RAM](https://nl.wikipedia.org/wiki/Random-access_memory)) by acquiring a unit of 1TB. This is a precious resource that can be leveraged for high-performance computing (HPC), provided all other components required for a working system are also sufficiently provisioned and configured. In terms of hardware, these components are the following:
+The Research and Education sector has invested in extra working memory (RAM) by acquiring a unit of 1TB. This is a precious resource that can be leveraged for high-performance computing (HPC), provided all other components required for a working system are also sufficiently provisioned and configured. In terms of hardware, these components are the following:
 
-- **[CPU](https://nl.wikipedia.org/wiki/Processor_(computer))** - this is the hamster wheel that does the actual computing, so this also needs to be both fast but also somehow parallelized (i.e. multiple hamster wheels, spinning side by side, very quickly). Although relatively many _virtual_ CPUs have been allocated to high mem system version 1.0, performance is suboptimal for reasons outlined below.
+- **CPU** - this is the hamster wheel that does the actual computing, so this also needs to be both fast but also somehow parallelized (i.e. multiple hamster wheels, spinning side by side, very quickly). Although relatively many _virtual_ CPUs have been allocated to high mem system version 1.0, performance is suboptimal for reasons outlined below.
 - **Storage** - our research generates more and more raw input data, and analysis workflows also generate intermediate data that requires yet more storage. Within this context, it is useful to make a distinction between _archival_ storage on the one hand, e.g. for immutable, raw input data, and _working_ storage for data that is actively being processed on the other. The former can be cheaper and slower (but bigger), the latter should be faster but consequently will be smaller and more expensive. At the onset of high mem 1.0, only limited fast storage was assigned. Some network storage has since been added but both are a haphazard mix of _archival_ and _working_ storage.
 
 ## Putting components together

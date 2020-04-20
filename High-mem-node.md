@@ -6,6 +6,7 @@ This document summarizes the lessons learned from running a 1.0 implementation o
 - The equivalent in real hardware as was assigned to the OpenStack project should be sufficient, provided that the research data management dossier progresses, both in terms of policy and infrastructure for archival storage.
 - The basic multi-user system is maintained but becomes more restrictive in user data storage quota and number of jobs to launch concurrently.
 - Administration of this system is handled by power users from O&O, who operate with a ticketing system for tracking progress on tasks and incidents.
+- This migration should be enacted late in the summer (e.g. August), when student projects are at a low.
 
 # Background
 
@@ -36,8 +37,8 @@ The experiences with the high mem node so far show that the hybrid approach of r
 
 For the next version of the high mem node, the following changes would need to be made:
 
-- Instead of through OpenStack, the 1TB RAM, as well as sufficient CPU cores and storage are made available as 'bare metal. 64 _actual_ CPU cores would allow on the order of four jobs with 16 cores each concurrently, which should meet current needs. 10 TB storage would be comfortable **provided this is treated as _working_ storage, backed by a larger research data management system (i.e. both policy and infrastructure).**
+- Instead of through OpenStack, the 1TB RAM, as well as sufficient CPU cores and storage are made available as 'bare metal'. 64 _actual_ dedicated CPU cores would allow on the order of four jobs with 16 cores each concurrently, which should meet current needs. 10 TB storage would be comfortable **provided this is treated as _working_ storage, backed by a larger research data management system (i.e. both policy and infrastructure).**
 - The multi-user system is maintained, and existing user accounts are migrated. However, fixed storage quota are imposed and old user data are rotated away from the node and onto cheaper storage.
 - Allowances for concurrent batch processing are incremented conservatively to better learn the limits of the system and avoid overruns.
-- A team of power user admins (from O&O) is formed to manage maintenance (software installs, user account creation) and address incidents. That team can be contacted as a team, and uses a ticketing system for tracking tasks and requests.
+- A team of power users / admins (from O&O) is formed to manage maintenance (software installs, user account creation) and address incidents. That team can be contacted as a team, and uses a ticketing system for tracking tasks and requests.
 - This migration should be enacted late in the summer (e.g. August), when student projects are at a low.

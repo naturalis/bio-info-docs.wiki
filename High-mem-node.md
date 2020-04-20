@@ -1,13 +1,15 @@
 # Special COVID-19 policy measures
 
-In light of the unusual situation at time of writing, the following immediate measures are taken (to be followed by the points elaborated upon in the remainder of this document):
+In light of the unusual situation at time of writing, the following immediate measures are taken:
 
 - Compute capacity overruns (degraded performance, crashes, other incidents) will be minimized technologically by a strict SLURM configuration policy of serial jobs, on a first-in-first-out basis.
 - The provisional admin team (Rutger Vos, Dick Groenenberg, Jan Macher) jointly manage the resource by performing software installs, managing user accounts, and addressing incidents.
 - New user accounts are only added in connection with projects from [the bioinformatics projects list](https://docs.google.com/spreadsheets/d/19zcrP2D3ZrUUULI1-ZiBup0k0Z9j74iwJyQnbKf8e68/edit#gid=1493230267).
 - Incidents resulting from inappropriate usage may result in the termination of user accounts at the discretion of the provisional admin team.
 
-# Summary of future plans
+These immediate measures will be followed, as the developing situation permits, by the upgrade plans that are elaborated upon in the remainder of this document.
+
+# Summary of upgrade plans
 
 This document summarizes the lessons learned from running a 1.0 implementation of a multi-user, high-performance compute cluster built around O&O's investment in working memory (i.e. 1TB RAM). The issues that were encountered are fixable, but require a migration to a reconfigured system. The recommendations for this migration are as follows:
 

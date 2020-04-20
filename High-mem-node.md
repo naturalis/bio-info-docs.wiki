@@ -2,6 +2,8 @@
 
 ## Requirements for doing computational research with 1TB RAM
 
+**Hardware and software must come together to get the most out of 1TB RAM**
+
 The Research and Education sector has invested in extra working memory ([RAM](https://nl.wikipedia.org/wiki/Random-access_memory)) by acquiring a unit of 1TB. This is a precious resource that can be leveraged to do computational research, provided all other components required for a working system are also sufficiently provisioned and configured. In terms of hardware, these components are the following:
 
 - **[CPU](https://nl.wikipedia.org/wiki/Processor_(computer))** - this is the hamster wheel that does the actual computing, so this also needs to be both fast but also somehow parallelized (i.e. multiple hamster wheels, spinning side by side, very quickly).
@@ -11,6 +13,8 @@ In terms of software, computational research more or less requires a [Linux](htt
 
 ## Putting the components together
 
+**Hardware and software have been integrated in OpenStack, which incurs overhead**
+
 Hardware and software can be put together in a number of different ways. The approach so far has been to provision the 1TB RAM unit out of the pool of existing hardware (CPU and storage) from the server racks of Naturalis co-located at an off-site data center. All this hardware is administered using [OpenStack](https://en.wikipedia.org/wiki/OpenStack). The ICT department of Naturalis uses this to facilitate many kinds of computing. The OpenStack system allows virtual computers (_instances_) to be assembled using a web interface. A user of the system is assigned a _project_ within which they can select the number of _virtual_ CPUs, the amount of RAM, the amount of storage, and the operating system for an instance. Once that instance is up and running, the user logs in and can do whatever they like (including corrupting their system, by which the OpenStack as a whole is unaffected). 
 
 ICT uses this system to run different institutional web servers, databases, and applications but also offers access to researchers to create their own instances for research. This [IaaS](https://nl.wikipedia.org/wiki/Infrastructure_as_a_service) model is convenient for ICT because they don't have to concern themselves with the maintenance of the instances that researchers create (you break it, you bought it, so to speak) and it's convenient for researchers because they have full admin rights on their instances (something that has been requested repeatedly).
@@ -19,9 +23,11 @@ Integrated into this system, the 1TB RAM unit thus is part of a project where th
 
 ## Managing the system for user access
 
+**The system is accessed by multiple users, which is efficient but also challenging**
+
 Different strategies exist for integrating a fully operational system into our work processes. Pursuant to the IaaS model, an approach that has been considered is to simply administer the 1TB RAM + components just like any other OpenStack resources: a single user claims some, installs their operating system and tools as they see fit, and then releases the resources when they are done. Our experiences with OpenStack usage for research so far suggest that this might be wasteful. Overruns in projected timelines for the release of OpenStack instances and projects are the norm. Not because these resources are being used intensively all the time, but because research projects are unpredictable (i.e. experiments might need redoing, researchers might have to deal with long review cycles, etc.). Under this model, the 1TB RAM would be underutilized.
 
-An alternative is to provide access to the system under a multi-user model. Researchers get an account with which they can log in, but this account is limited in user rights. This is because they are now all working within the same running operating system, which unlike the OpenStack system as a whole can crash and take everybody else's processes with it. The system should therefore become protected from file ending up everywhere and from too many processes being launched at the same time.
+An alternative is to provide access to the system under a multi-user model. Researchers get an account with which they can log in, but this account is limited in user rights. This is because they are now all working within the same running operating system, which unlike the OpenStack system as a whole can crash and take everybody else's processes with it. The system should, therefore, be protected from files ending up everywhere and from too many processes being launched at the same time. The former is done by limiting user rights, the latter is done by implementing a queueing system ([SLURM](https://en.wikipedia.org/wiki/Slurm_Workload_Manager)) for job processing. The multi-user model, which is the standard in academic computing, was chosen. Under this model, resources are used more efficiently but sharing the resources raises its own challenges.
 
 The OpenStack environment includes a node that has 1TB of RAM and 48 cores. This is a very convenient resource, but it has some strings attached. The following rules and procedures apply:
 

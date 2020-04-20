@@ -21,7 +21,7 @@ Integrated into this system, the 1TB RAM unit thus is part of a _project_ where 
 
 A fully operational system can be integrated into our work processes in a number of different ways. Pursuant to the IaaS model, an approach that has been considered is to simply administer the 1TB RAM + components just like any other OpenStack resources: a single user claims some, installs their operating system and tools as they see fit, and then releases the resources when they are done. Our experiences with OpenStack usage for research so far suggest that this might be wasteful. Overruns in projected timelines for the release of OpenStack instances and projects are the norm. Not because these resources are being used intensively all the time, but because research projects are unpredictable (i.e. experiments might need redoing, researchers might have to deal with long review cycles, etc.). Under this model, the 1TB RAM would be underutilized.
 
-
+An alternative is to provide access to the system under a multi-user model. Researchers get an account with which they can log in, but this account is limited in user rights. This is because they are now all working within the same running operating system, which unlike the OpenStack system as a whole can crash and take everybody else's processes with it. The system should therefore become protected from file ending up everywhere and from too many processes being launched at the same time.
 
 The OpenStack environment includes a node that has 1TB of RAM and 48 cores. This is a very convenient resource, but it has some strings attached. The following rules and procedures apply:
 

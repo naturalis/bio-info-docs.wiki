@@ -68,3 +68,34 @@ How to connect to dino on the high mem cluster?
 - -u is your normal user name, e.g. rutger.vos
 - -p is your log on password
 - -m is a mount point, i.e. a folder that will become the shortcut to the DINO
+
+# Option 4: Lab file share
+
+The [High-mem-node](../High-mem-node) has access to 10TB of file storage on a mounted
+volume. This is a temporary solution that has numerous caveats that must be observed:
+
+1. This is a samba share that is technically tied to the normal authentication system
+   of Naturalis, namely to Rutger's user account. This is basically irrelevant for its
+   operation when mounted (once it's plugged into the Linux environment, Rutger's 
+   permissions do not apply), but it has the inconvenient effect that it needs to be
+   remounted at every password change.
+2. The directory structure is strictly tied to accepted bioinformatics projects, i.e.
+   the top-level folders have project codes as defined in the project calendar. No
+   project code = no storage. Going forward, this is formally not a problem as access
+   to the node is only granted to those with accepted projects, but may be an issue
+   for those granted access before the new, stricter policies.
+3. Due to the way in which ownership and rights are applied to files on the share when
+   it is mounted, all files belong to `root`. However, the group that is applied is 
+   `researchers`, which means anyone can read/write to the share.
+4. As this is a networked drive, access is a lot slower than to files on the high mem
+   itself. The basic workflow is thus:
+   1. Archive raw data on the file share
+   2. Stage a copy of the raw data on the high mem for analysis
+   3. Run analyses
+   4. Copy result data to the file share (i.e. free up space on the high mem)
+
+As a reminder, this is the mount command:
+
+```{bash}
+sudo mount -t cifs //fs-smb-027.ad.naturalis.nl/groups/NGS /fileserver -o username=rutger.vos,workgroup=nnm,uid=$(id -u),gid=researchers,rw
+```

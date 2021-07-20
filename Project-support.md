@@ -4,7 +4,7 @@ Naturalis has a total of 1.3FTE in bioinformaticians within the organization:
 - [Marten Hoogeveen](https://smoelenboek.naturalis.nl/smoel/314), who is a project staffer working in the lab.
   Marten is specialized in the analysis of metabarcoding data, with a focus on the outcomes of the DNA WaterScan
   project and related initiatives. -->
-- [Dick Groenenberg](https://www.naturalis.nl/node/678), who is a part-time (0.8 FTE) bioinformatician. Dick is specialized in DNA sequence analysis, e.g. for the purpose of 
+- [Dick Groenenberg](https://www.naturalis.nl/en/dick-groenenberg), who is a part-time (0.8 FTE) bioinformatician. Dick is specialized in DNA sequence analysis, e.g. for the purpose of 
   small genome assembly and phylogenetics.
 - [Rutger Vos](https://www.naturalis.nl/node/627), part-time (0.5FTE) bioinformatician and part-time
   researcher in Understanding Evolution. Rutger applies a variety of technologies and programming languages

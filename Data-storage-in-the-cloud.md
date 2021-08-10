@@ -99,3 +99,11 @@ As a reminder, this is the mount command:
 ```{bash}
 sudo mount -t cifs //fs-smb-027.ad.naturalis.nl/groups/NGS /fileserver -o username=rutger.vos,workgroup=ad,uid=$(id -u),gid=researchers,rw
 ```
+
+Note the following:
+
+- you can add path fragments after /groups/NGS to identify subfolders
+- /fileserver is the mount point on the instance, which must be an empty but existing folder
+- username is the account on dino that has access to the folder
+- uid is the user ID on the instance, which is the account that will then virtually own the files on dino
+- same for the gid

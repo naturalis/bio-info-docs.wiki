@@ -97,5 +97,5 @@ volume. This is a temporary solution that has numerous caveats that must be obse
 As a reminder, this is the mount command:
 
 ```{bash}
-sudo mount -t cifs //fs-smb-027.ad.naturalis.nl/groups/NGS /fileserver -o username=rutger.vos,workgroup=nnm,uid=$(id -u),gid=researchers,rw
+sudo mount -t cifs //fs-smb-027.ad.naturalis.nl/groups/NGS /fileserver -o username=rutger.vos,workgroup=ad,uid=$(id -u),gid=researchers,rw
 ```

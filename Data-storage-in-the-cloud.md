@@ -1,12 +1,17 @@
 # Option 1: Google Drive
 
-If you are only interested in sharing and moving data around by pointing and clicking then this is the obvious choice right now. Note that the high-mem cluster has [gdrive](https://github.com/gdrive-org/gdrive) installed.
+If you are only interested in sharing and moving data around by pointing and clicking then this is a reasonable choice right now. There are several downsides to this: 
+
+1. Unless you jump through a lot of hoops, the only protocol by which you can upload/download is via HTTPS, which is not the fastest so could be a problem for large files.
+2. Although Google drive folders can theoretically be mounted in Linux environments, this is very unstable and slow. Practically impossible if you have big data to analyze.
+3. Google drive folders are not FAIR in the sense that they are not discoverable to people with which the folder has not been shared with (i.e. not 'Findable') and only accessible with some levels of indirection/redirection (so not really 'Accessible').
+4. Google drive folders are tied to Naturalis accounts. When temporary appointments (e.g. interns, PhD students, postdocs) end, the account and its folders are deleted.
 
 # Option 2: Cloud volumes
 
 (Note that there is also a [concise how to](https://github.com/naturalis/openstack-docs/wiki/Howto:-Creating-and-using-Volumes-on-a-Linux-instance) provided by the ICT dept. describing the same steps)
 
-If you want programmatic access (e.g. from scripts or command line programs) then it makes sense to make a 'data volume' in the open stack cloud. This functions more or less as a virtual USB drive that you can connect to different instances. Here now follows a quick step by step for how to do this:
+If you want programmatic access (e.g. from scripts or command-line programs) then it makes sense to make a 'data volume' in the open stack cloud. This functions more or less as a virtual USB drive that you can connect to different instances. Here now follows a quick step by step for how to do this:
 
 1. Within your OpenStack project, click the 'Volumes' menu item on the left (under 'Compute')
 2. Click the button '+ Create Volume'
@@ -51,6 +56,8 @@ Notice how there is /dev/vdb, which is only 64MiB, but also /dev/vdc, having 900
 9. Create a location ('mount point') to which the drive will be attached, e.g. `mkdir /home/ubuntu/data`
 10. Mount the drive: `sudo mount /dev/vdc /home/ubuntu/data`
 11. Give the drive to the ubuntu user: `sudo chown ubuntu /home/ubuntu/data`
+
+Note, however, that this approach is not FAIR. It results in opaque blocks of data whose contents are entirely unknown to anyone other than the creator.
 
 # Option 3: Dino
 

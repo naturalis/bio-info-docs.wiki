@@ -53,3 +53,9 @@ For the next version of the high mem node, the following changes would need to b
 - Allowances for concurrent batch processing are incremented conservatively to better learn the limits of the system and avoid overruns.
 - A team of power users / admins (from O&O) is formed to manage maintenance (software installs, user account creation) and address incidents. That team can be contacted as a team, and uses a ticketing system for tracking tasks and requests.
 - This migration should be enacted late in the summer (e.g. August), when student projects are at a low.
+
+# Slurm - submitting jobs
+
+Since this page was actually [introduced](https://github.com/naturalis/bio-info-docs/wiki/Bioinformatics-at-Naturalis) as "getting accounts, access, submitting jobs" it should probably mention how to submit jobs using Slurm. In [this video](https://www.youtube.com/watch?v=dudl8b1eINo) Rutger explains among other things sbatch, sinfo and scancel. Once you have a registered account, [example.sh]() will be present in your home folder. Jobs can be put in the queue like this:
+
+`sbatch example.sh`

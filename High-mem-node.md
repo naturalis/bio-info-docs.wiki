@@ -56,6 +56,6 @@ For the next version of the high mem node, the following changes would need to b
 
 # Slurm - submitting jobs
 
-Since this page was actually [introduced](https://github.com/naturalis/bio-info-docs/wiki/Bioinformatics-at-Naturalis) as "getting accounts, access, submitting jobs" it should probably mention how to submit jobs using Slurm. In [this video](https://www.youtube.com/watch?v=dudl8b1eINo) Rutger explains among other things sbatch, sinfo and scancel. Once you have a registered account, [example.sh]() will be present in your home folder. Jobs can be put in the queue like this:
+Since this page was actually [introduced](https://github.com/naturalis/bio-info-docs/wiki/Bioinformatics-at-Naturalis) as "getting accounts, access, submitting jobs" it should probably mention how to submit jobs using Slurm. In [this video](https://www.youtube.com/watch?v=dudl8b1eINo) Rutger explains among other things sbatch, sinfo and scancel. Once you have a registered account, [example.sh](https://github.com/naturalis/bio-info-docs/blob/master/docs/example.sh) will be present in your home folder. Jobs can be put in the queue like this:
 
 `sbatch example.sh`

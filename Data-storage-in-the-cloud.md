@@ -62,7 +62,7 @@ Note, however, that this approach is not FAIR. It results in opaque blocks of da
 # Option 3: Dino
 
 First things first, how to connect to dino on OSX?\
-_only from within the Naturalis network_\
+_only from within the Naturalis network_
 
 1. Go to Finder, select "Go" ("Ga") from the top menu and select "Connect to server" ("Verbind met server")
 2. As the address, enter `smb://nnm.local` and click connect
@@ -70,7 +70,7 @@ _only from within the Naturalis network_\
 4. Select the "DINO" volume from the list of available volumes
 
 How to connect to dino on the high mem cluster?\
-_requires EduVPN outside the Naturalis network_\
+_requires EduVPN outside the Naturalis network_
 
 `mount_dino -u <user> -p <pass> -m <mountpoint>`
 

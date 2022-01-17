@@ -1,14 +1,12 @@
-Naturalis has a total of 1.3FTE in bioinformaticians within the organization:
+Naturalis has a total of 2.3 FTE in bioinformaticians within the organization:
 
-<!--
-- [Marten Hoogeveen](https://smoelenboek.naturalis.nl/smoel/314), who is a project staffer working in the lab.
-  Marten is specialized in the analysis of metabarcoding data, with a focus on the outcomes of the DNA WaterScan
-  project and related initiatives. -->
-- [Dick Groenenberg](https://www.naturalis.nl/en/dick-groenenberg), who is a part-time (0.8 FTE) bioinformatician. Dick is specialized in DNA sequence analysis, e.g. for the purpose of 
-  small genome assembly and phylogenetics.
-- [Rutger Vos](https://www.naturalis.nl/node/627), part-time (0.5FTE) bioinformatician and part-time
+- [Dick Groenenberg](https://www.naturalis.nl/en/dick-groenenberg), who is a part-time (0.8 FTE) bioinformatician. Dick manages Naturalis' [Galaxy](https://galaxy.naturalis.nl) and is specialized in DNA sequence analysis, e.g. for the purpose of phylogenetics and
+  small genome assemblies.
+- [Rutger Vos](https://www.naturalis.nl/node/627), part-time (0.5 FTE) bioinformatician and part-time
   researcher in Understanding Evolution. Rutger applies a variety of technologies and programming languages
   to develop complex workflows, new tools, and algorithms.
+- [Pierre-Ettiene Choley]() (pierreetienne.cholley@naturalis.nl), who is a full-time (1.0 FTE) bioinformatician. Pierre-Ettiene is 
+  dedicated to [Arise](https://www.arise-biodiversity.nl).
 
 You can apply for support from the bioinformaticians by following these steps:
 

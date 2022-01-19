@@ -5,7 +5,7 @@ Naturalis has a total of 2.3 FTE in bioinformaticians within the organization:
 - [Rutger Vos](https://www.naturalis.nl/node/627), part-time (0.5 FTE) bioinformatician and part-time
   researcher in Understanding Evolution. Rutger applies a variety of technologies and programming languages
   to develop complex workflows, new tools, and algorithms.
-- [Pierre-Ettiene Choley]() (pierreetienne.cholley@naturalis.nl), who is a full-time (1.0 FTE) bioinformatician. Pierre-Ettiene is 
+- [Pierre-Etienne Choley]() (pierreetienne.cholley@naturalis.nl), who is a full-time (1.0 FTE) bioinformatician. Pierre-Ettiene is 
   dedicated to [Arise](https://www.arise-biodiversity.nl).
 
 You can apply for support from the bioinformaticians by following these steps:

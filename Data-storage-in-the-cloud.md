@@ -116,3 +116,4 @@ Note the following:
 - username is the account on dino that has access to the folder
 - uid is the user ID on the instance, which is the account that will then virtually own the files on dino
 - same for the gid
+- *The URL has been remapped, see [here](https://docs.google.com/spreadsheets/d/1EKHcXx0UXTdmIvHnrpILscE61eWRwFKM9R4MAbTzwJk/edit#gid=0)*

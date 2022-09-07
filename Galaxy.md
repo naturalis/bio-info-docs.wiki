@@ -7,5 +7,5 @@
 - [Galaxy-server at Naturalis](http://145.136.240.164:8080/user/login?use_panels=True&redirect=%2Fuser%2F) _Note: in migration to Ubuntu 18.04LTS_
 -->
 - **[Galaxy tutorials Naturalis](https://naturalis.github.io/naturalis-galaxy-tutorials/)** <-- **New students start here!**
-- [Galaxy Configuration](Galaxy_Configuration)
+- [Galaxy Configuration](Galaxy-Configuration)
 - [learn Galaxy](https://galaxyproject.org/learn/) _external link_

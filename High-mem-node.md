@@ -1,13 +1,4 @@
-# Special COVID-19 policy measures
-
-**In light of the unusual situation at time of writing, the following immediate measures are taken to ensure continuity of operation of the high mem node:**
-
-- **Compute capacity overruns (degraded performance, crashes, other incidents) will be minimized technologically by a strict SLURM configuration policy of serial jobs, on a first-in-first-out basis.**
-- **The provisional admin team (Rutger Vos, Dick Groenenberg, Jan Macher) jointly manage the resource by performing software installs, managing user accounts, and addressing incidents. This may include killing processes that risk overloading the infrastructure.**
-- **Incidents resulting from inappropriate usage may result in the termination of user accounts at the discretion of the provisional admin team.**
-- **New user accounts are only added in connection with projects from [the bioinformatics projects list](https://docs.google.com/spreadsheets/d/19zcrP2D3ZrUUULI1-ZiBup0k0Z9j74iwJyQnbKf8e68/edit#gid=1493230267).**
-
-These immediate measures will be followed, as the developing situation permits, by the upgrade plans that are elaborated upon in the remainder of this document.
+# THE HIGH MEM IS RETIRED, THIS PAGE IS OLD NEWS
 
 # Summary of upgrade plans
 

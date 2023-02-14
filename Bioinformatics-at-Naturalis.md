@@ -6,7 +6,7 @@ The Wiki covers the following subjects:
 ## Infrastructure
 
 - **[OpenStack](https://github.com/naturalis/openstack-docs/wiki)** - access, acquiring and managing compute resources
-- **[RStudio/DADA2](https://github.com/naturalis/bio-info-docs/wiki/DADA2)** - access, running analyses, managing data
+- **[RStudio/DADA2](https://github.com/naturalis/bio-info-docs/wiki/DADA2---RStudio-server)** - access, running analyses, managing data
 - **[Galaxy](https://github.com/naturalis/bio-info-docs/wiki/Galaxy)** - access, running analyses, managing data, adding tools
 - **[CRS](https://crs.naturalis.nl/Atlantisweb/pages/publiek/Login.aspx?restart=true&action=afmelden)** - access, managing data, linking barcodes, accessing the **[NBA](https://science.naturalis.nl/en/ict/products/data-api/)**
 - **[GitHub](https://github.com/naturalis)** - access, managing source code
